@@ -1,0 +1,18 @@
+<!-- Owner: Manahil Saifi (42646) -->
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seat Selection | MovieFlix</title><link rel="icon" href="images/logo.svg"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"></head>
+<body data-page="seats">
+<header><a class="logo" href="index.html"><img src="images/logo.svg" alt="MovieFlix logo" width="38" height="38"><span>Movie<b>Flix</b></span></a>
+<button id="menuBtn" aria-label="Menu">&#9776;</button><nav id="nav"><a href="index.html">Home</a><a href="movies.html">Movies</a><a href="showtime.html" class=on>Book Now</a><a href="track.html">My Booking</a><a href="terms.html">Rules &amp; Payment</a><a href="contact.html">About &amp; Contact</a></nav></header>
+<main>
+<div class="prog"><span class=on>1. Showtime</span><span class=on>2. Seats</span><span>3. Details</span><span>4. Review</span><span>5. Payment</span><span>6. Confirmed</span></div>
+<h1>Select Your Seats</h1><div id="seatBox"><p class="summ" id="sSum"></p><form id="seatForm" class="card" novalidate>
+<label>Seat type<select id="bType"><option value="800">Standard - Rs. 800</option><option value="1000">Gold - Rs. 1,000</option><option value="1300">Premium - Rs. 1,300</option></select></label>
+<p>Click seats below (max 8):</p><div id="seats" class="seats"></div>
+<p class="legend"><i class="s"></i> Free <i class="s sel"></i> Selected <i class="s bk"></i> Booked</p>
+<p class="total">Seats: <b id="sList">none</b><br>Total: <b id="sTotal">Rs. 0</b></p><p class="err" id="bErr"></p>
+<a class="btn alt" href="showtime.html">Back</a> <button class="btn" type="submit">Next: Your Details</button></form></div>
+</main>
+<footer><b>MovieFlix &middot; IoBM Campus Cinema</b><br>Institute of Business Management (IoBM), Korangi Creek, Karachi, Sindh 75190, Pakistan<br>Email: movieflix@gmail.com<br>&copy; 2026 MovieFlix. Posters belong to their respective owners; placeholder art is shown where no poster is added.</footer>
+<script src="js/script.js"></script></body></html>
