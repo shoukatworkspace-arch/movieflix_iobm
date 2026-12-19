@@ -1,0 +1,21 @@
+<!-- Owner: Manahil Saifi (42646) -->
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Payment | MovieFlix</title><link rel="icon" href="images/logo.svg"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"></head>
+<body data-page="payment">
+<header><a class="logo" href="index.html"><img src="images/logo.svg" alt="MovieFlix logo" width="38" height="38"><span>Movie<b>Flix</b></span></a>
+<button id="menuBtn" aria-label="Menu">&#9776;</button><nav id="nav"><a href="index.html">Home</a><a href="movies.html">Movies</a><a href="showtime.html" class=on>Book Now</a><a href="track.html">My Booking</a><a href="terms.html">Rules &amp; Payment</a><a href="contact.html">About &amp; Contact</a></nav></header>
+<main>
+<div class="prog"><span class=on>1. Showtime</span><span class=on>2. Seats</span><span class=on>3. Details</span><span class=on>4. Review</span><span class=on>5. Payment</span><span>6. Confirmed</span></div>
+<h1>Payment</h1><div class="two"><form id="payForm" class="card" novalidate>
+<p>Booking: <b id="pInfo">-</b><br>Total to pay: <b id="pTotal">Rs. 0</b> &middot; Hold time left: <b id="timer">20:00</b></p>
+<label>Pay with<select id="pWay"><option>Easypaisa</option><option>JazzCash</option></select></label>
+<label>Sender number<input id="pSender" placeholder="03XXXXXXXXX" maxlength="11"></label>
+<label>Transaction ID (TID)<input id="pTid" placeholder="e.g. 12345678AB"></label>
+<label class="chk"><input type="checkbox" id="pAgree"> I accept the <a href="terms.html">Payment &amp; Refund Terms</a></label>
+<p class="err" id="pErr"></p><button class="btn" type="submit">Submit Payment Proof</button></form>
+<aside class="card"><h3>Pay with</h3><p>Easypaisa or JazzCash.<br>Account title: <b>MovieFlix</b><br>The MovieFlix team shares the wallet account details with you when you confirm your booking.</p>
+<p class="note">Demo project: do not send real money.</p></aside></div>
+</main>
+<footer><b>MovieFlix &middot; IoBM Campus Cinema</b><br>Institute of Business Management (IoBM), Korangi Creek, Karachi, Sindh 75190, Pakistan<br>Email: movieflix@gmail.com<br>&copy; 2026 MovieFlix. Posters belong to their respective owners; placeholder art is shown where no poster is added.</footer>
+<script src="js/script.js"></script></body></html>
